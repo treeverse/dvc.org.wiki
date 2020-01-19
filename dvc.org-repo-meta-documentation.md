@@ -1,0 +1,1 @@
+This wiki is about the repo, not about DVC or dvc.org
