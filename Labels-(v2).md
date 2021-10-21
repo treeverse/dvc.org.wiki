@@ -75,13 +75,13 @@ Note that, in most cases `size/L`, `size/XL`, `size/XXL`, `size/EPIC` issues are
 
 The following labels are intended to be created by scripts for faster navigation and filtering. If you create the titles conforming to the rules, they are put to the issue periodically. You don't need to put them every time you create an issue. 
 
-- `content/start`: Issues with the title beginning with `start:`
+- `content/start`: Issues with the title beginning with `start:` or `get-started:`
 
-- `content/guide`: Issues with the title beginning with `guide:`
+- `content/guide`: Issues with the title beginning with `guide:` or `user-guide:`
 
-- `content/cases`: Issues with the title beginning with `cases:`
+- `content/cases`: Issues with the title beginning with `cases:` or `use-cases:`
 
-- `content/ref`: Issues with the title beginning with `ref:` or `cmd:`
+- `content/ref`: Issues with the title beginning with `ref:`, `cmd:` or `cmd ref:`
 
 - `content/blog`: Issues with the title beginning with `blog:`
 
